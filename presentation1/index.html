@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Développement personnel • Esprit critique • Esprit de groupe — Présentation (30 diapos)</title>
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --accent:#61dafb;
+      --muted:#a9b3c2;
+      --glass: rgba(255,255,255,0.03);
+      --max-w:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071122 0%,var(--bg) 100%);color:#e6eef6}
+    .stage{max-width:var(--max-w);margin:28px auto;background:transparent;position:relative}
+
+    /* Slide container */
+    .slide{display:none;padding:48px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.6);background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));min-height:64vh}
+    .slide.active{display:block}
+
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+    .title{font-size:20px;font-weight:600;letter-spacing:0.4px}
+    .meta{color:var(--muted);font-size:13px}
+
+    h1,h2{margin:0 0 12px 0}
+    h1{font-size:34px}
+    h2{font-size:22px;color:var(--accent)}
+    p{line-height:1.5;color:#dbe9f7}
+    ul{padding-left:18px}
+    li{margin-bottom:8px}
+
+    /* Controls */
+    .controls{display:flex;gap:8px;align-items:center}
+    button{background:var(--glass);border:1px solid rgba(255,255,255,0.04);color:var(--accent);padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:600}
+    button.secondary{background:transparent;color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+
+    .progress{height:6px;background:rgba(255,255,255,0.04);border-radius:100px;overflow:hidden;flex:1}
+    .progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#78ffd6);width:0%}
+
+    /* Layout for slide content */
+    .cols{display:grid;grid-template-columns:1fr 360px;gap:26px;align-items:start}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .aside h3{margin-top:0;color:var(--muted);font-weight:600}
+
+    /* Mobile */
+    @media (max-width:900px){
+      .cols{grid-template-columns:1fr;}
+      .title{font-size:16px}
+      h1{font-size:26px}
+    }
+
+    /* Small helper */
+    .hint{font-size:13px;color:var(--muted)}
+
+    /* Nice fade */
+    .slide{animation:fade .25s ease}
+    @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  </style>
+</head>
+<body>
+  <div class="stage" role="application" aria-label="Présentation : Développement personnel">
+    <header>
+      <div>
+        <div class="title">Développement personnel • Esprit critique • Esprit du groupe</div>
+        <div class="meta">30 diapositives — Utilisez ← →, ou les boutons pour naviguer</div>
+      </div>
+      <div class="controls">
+        <button id="prev">← Précédent</button>
+        <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+        <button id="next">Suivant →</button>
+        <button id="start" class="secondary">Démarrer depuis le début</button>
+      </div>
+    </header>
+
+    <!-- Slides -->
+
+    <main id="slides">
+
+      <!-- 1 Titre -->
+      <section class="slide active" data-index="1">
+        <h1>Développement personnel, esprit critique et esprit du groupe</h1>
+        <p>Présentation synthétique en 30 diapositives — objectifs : comprendre les notions, apprendre des techniques pratiques et renforcer la collaboration.</p>
+        <div class="cols" style="margin-top:18px">
+          <div class="card">
+            <h2>Au programme</h2>
+            <ul>
+              <li>Définition & piliers du développement personnel</li>
+              <li>Esprit critique : outils & limites</li>
+              <li>Esprit de groupe : dynamique et leadership</li>
+            </ul>
+          </div>
+          <aside class="card aside">
+            <h3>Conseil</h3>
+            <p class="hint">Appuyez sur les flèches ← → pour avancer. Sur mobile, tapez sur l'écran à droite/gauche.</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Slides 2..10 : Developpement personnel -->
+
+      <section class="slide" data-index="2">
+        <h2>Qu'est-ce que le développement personnel ?</h2>
+        <p>Processus actif visant à améliorer ses compétences, sa confiance et son bien-être pour mener une vie plus épanouie.</p>
+        <img src = "images/WhatsApp Image 2025-11-01 at 21.19.22.jpeg">
+      </section>
+
+      <section class="slide" data-index="3">
+        <h2>Objectifs du développement personnel</h2>
+        <ul>
+          <li>Se connaître (valeurs, forces, faiblesses)</li>
+          <li>Fixer et atteindre des objectifs</li>
+          <li>Gérer ses émotions et son temps</li>
+        </ul>
+        <img src = "images/WhatsApp Image 2025-11-01 at 21.19.34.jpeg">
+      </section>
+
+      <section class="slide" data-index="4">
+        <h2>Les piliers fondamentaux</h2>
+        <ul>
+          <li>Connaissance de soi</li>
+          <li>Habitudes & routines</li>
+          <li>Compétences sociales</li>
+          <li>Santé physique et mentale</li>
+        </ul>
+        <img src = "images/WhatsApp Image 2025-11-01 at 21.19.48.jpeg">
+      </section>
+
+      <section class="slide" data-index="5">
+        <h2>Connaissance de soi</h2>
+        <p>Identifier ses valeurs, ses motivations et ses réactions pour mieux orienter ses choix.</p>
+        <img src = "images/WhatsApp Image 1.jpeg">
+      </section>
+
+      <section class="slide" data-index="6">
+        <h2>Fixer des objectifs efficaces (SMART)</h2>
+        <ul>
+          <li>Spécifique</li>
+          <li>Mesurable</li>
+          <li>Atteignable</li>
+          <li>Réaliste</li>
+          <li>Temporellement défini</li>
+        </ul>
+        <img src = "images/WhatsApp Image 2.jpeg "
+        width="600px">
+      </section>
+
+      <section class="slide" data-index="7">
+        <h2>Confiance en soi</h2>
+        <p>Se bâtit par petites victoires, acceptation de l'erreur et auto-compassion.</p>
+      <img src = "images/WhatsApp Image 3.jpeg" width = "600px">
+      </section>
+
+      <section class="slide" data-index="8">
+        <h2>Gérer le stress et l'énergie</h2>
+        <ul>
+          <li>Techniques : respiration, pause active, sommeil</li>
+          <li>Planification pour limiter l'urgence</li>
+        </ul>
+        <img src = "images/WhatsApp Image 4.jpeg" width = "600px">
+      </section>
+
+      <section class="slide" data-index="9">
+        <h2>Intelligence émotionnelle</h2>
+        <p>Reconnaître, comprendre et réguler ses émotions et celles des autres.</p>
+        <img src = "images/Human-Resource-Planning-Meaning-Objectives-Importance.jpg" width = "600px">
+      </section>
+
+      <section class="slide" data-index="10">
+        <h2>Habitudes et routines</h2>
+        <p>Les routines quotidiennes structurent le progrès : petit pas réguliers > grands efforts sporadiques.</p>
+      </section>
+
+      <!-- Slides 11..20 : Esprit critique -->
+
+      <section class="slide" data-index="11">
+        <h2>Qu'est-ce que l'esprit critique ?</h2>
+        <p>Capacité à analyser l'information, détecter les biais et raisonner de façon cohérente avant d'accepter une idée.</p>
+      </section>
+
+      <section class="slide" data-index="12">
+        <h2>Pourquoi l'esprit critique est important</h2>
+        <ul>
+          <li>Se protéger des fausses informations</li>
+          <li>Prendre des décisions éclairées</li>
+          <li>Encourager le débat constructif</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="13">
+        <h2>Questions à se poser</h2>
+        <ul>
+          <li>Quelle est la source ?</li>
+          <li>Quel est le contexte ?</li>
+          <li>Quelles preuves soutiennent l'affirmation ?</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="14">
+        <h2>Biais cognitifs courants</h2>
+        <ul>
+          <li>Biais de confirmation</li>
+          <li>Biais d'ancrage</li>
+          <li>Effet de halo</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="15">
+        <h2>Analyser une source</h2>
+        <p>Vérifier l'autorité, la méthode, la date et l'intention de la publication.</p>
+      </section>
+
+      <section class="slide" data-index="16">
+        <h2>Pratiquer la pensée critique</h2>
+        <ul>
+          <li>Exercer la curiosité</li>
+          <li>Discuter avec des personnes de points de vue différents</li>
+          <li>Apprendre des erreurs de raisonnement</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="17">
+        <h2>Esprit critique et émotions</h2>
+        <p>Les émotions influencent le jugement. Prendre du recul aide à évaluer objectivement.</p>
+      </section>
+
+      <section class="slide" data-index="18">
+        <h2>Esprit critique dans l'éducation</h2>
+        <p>Encourager l'analyse et la discussion plutôt que la mémorisation seule.</p>
+      </section>
+
+      <section class="slide" data-index="19">
+        <h2>Limites de l'esprit critique</h2>
+        <p>Un excès de scepticisme peut mener à la paralysie décisionnelle; il faut combiner critique et confiance raisonnée.</p>
+      </section>
+
+      <section class="slide" data-index="20">
+        <h2>Outils pratiques</h2>
+        <ul>
+          <li>Checklist de vérification des sources</li>
+          <li>Mind-mapping pour organiser les arguments</li>
+          <li>Journal de réflexion</li>
+        </ul>
+      </section>
+
+      <!-- Slides 21..30 : Esprit de groupe -->
+
+      <section class="slide" data-index="21">
+        <h2>Qu'est-ce que l'esprit de groupe ?</h2>
+        <p>La capacité d'un ensemble d'individus à coopérer, partager une identité et atteindre des objectifs communs.</p>
+      </section>
+
+      <section class="slide" data-index="22">
+        <h2>Les avantages du travail en équipe</h2>
+        <ul>
+          <li>Complémentarité des compétences</li>
+          <li>Créativité renforcée</li>
+          <li>Soutien moral</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="23">
+        <h2>Valeurs favorisant la cohésion</h2>
+        <ul>
+          <li>Confiance</li>
+          <li>Respect</li>
+          <li>Transparence</li>
+          <li>Responsabilité</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="24">
+        <h2>Rôles dans un groupe</h2>
+        <p>Leader, facilitateur, exécuteur, créatif, contrôleur — chaque rôle est utile.</p>
+      </section>
+
+      <section class="slide" data-index="25">
+        <h2>Communication efficace</h2>
+        <p>Écoute active, feedback constructif et réunions productives.</p>
+      </section>
+
+      <section class="slide" data-index="26">
+        <h2>Gestion des conflits</h2>
+        <p>Aborder les désaccords rapidement et chercher des solutions gagnant-gagnant.</p>
+      </section>
+
+      <section class="slide" data-index="27">
+        <h2>Motivation collective</h2>
+        <p>Partager la vision, célébrer les succès et reconnaître les efforts individuels.</p>
+      </section>
+
+      <section class="slide" data-index="28">
+        <h2>Cohésion & appartenance</h2>
+        <p>Créer un environnement où chaque membre se sent écouté et valorisé.</p>
+      </section>
+
+      <section class="slide" data-index="29">
+        <h2>Leadership positif</h2>
+        <ul>
+          <li>Inspire par l'exemple</li>
+          <li>Écoute et délègue</li>
+          <li>Fait grandir les autres</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="30">
+        <h2>Synthèse & conclusion</h2>
+        <p>Le développement personnel, l'esprit critique et l'esprit de groupe se renforcent mutuellement. Cultiver ces trois axes permet de progresser seul et ensemble.</p>
+        <p class="hint">Merci — Questions ?</p>
+      </section>
+
+    </main>
+
+    <footer style="margin-top:18px;color:var(--muted);font-size:13px">Diapositive <span id="cur">1</span>/30</footer>
+    <br>
+    <&copy; 2025 Présentation générée par groupe 5. @FS
+  </div>
+
+  <script>
+    (function(){
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const total = slides.length;
+      const bar = document.getElementById('bar');
+      const cur = document.getElementById('cur');
+      let idx = 0;
+
+      function show(i){
+        slides.forEach(s=>s.classList.remove('active'));
+        slides[i].classList.add('active');
+        idx = i;
+        const pct = Math.round(((i+1)/total)*100);
+        bar.style.width = pct + '%';
+        cur.textContent = (i+1);
+      }
+
+      document.getElementById('next').addEventListener('click', ()=> show(Math.min(idx+1,total-1)));
+      document.getElementById('prev').addEventListener('click', ()=> show(Math.max(idx-1,0)));
+      document.getElementById('start').addEventListener('click', ()=> show(0));
+
+      // keyboard
+      window.addEventListener('keydown', (e)=>{
+        if(e.key === 'ArrowRight' || e.key === 'PageDown'){
+          show(Math.min(idx+1,total-1));
+        } else if(e.key === 'ArrowLeft' || e.key === 'PageUp'){
+          show(Math.max(idx-1,0));
+        } else if(e.key === 'Home') show(0);
+        else if(e.key === 'End') show(total-1);
+      });
+
+      // touch for mobile: swipe
+      let startX = null;
+      window.addEventListener('touchstart', (e)=>{ startX = e.touches[0].clientX; });
+      window.addEventListener('touchend', (e)=>{
+        if(startX === null) return;
+        const dx = (e.changedTouches[0].clientX - startX);
+        if(Math.abs(dx) > 40){ if(dx < 0) show(Math.min(idx+1,total-1)); else show(Math.max(idx-1,0)); }
+        startX = null;
+      });
+
+      // click on slide to advance
+      document.getElementById('slides').addEventListener('click', (e)=>{
+        // don't advance if clicked on a button
+        if(e.target.tagName.toLowerCase() === 'button') return;
+        const x = e.clientX || (e.touches && e.touches[0] && e.touches[0].clientX) || 0;
+        const w = window.innerWidth;
+        if(x > w*0.6) show(Math.min(idx+1,total-1));
+        else if(x < w*0.4) show(Math.max(idx-1,0));
+      });
+
+      // initialize
+      show(0);
+    })();
+  </script>
+</body>
+</html>
